@@ -85,7 +85,7 @@
     <h1>ZMS | Roblox CrossTrade – Robux Giveaways & Trading</h1>
     <p>Welcome to <strong>ZMS | Roblox CrossTrade</strong>, an active all-games Roblox giveaway and cross-trading Discord server. Join thousands of players for daily <strong>free Robux giveaways (GW)</strong>, invite rewards, rare in-game item drops, and safe cross-trading across every popular Roblox game.</p>
 
-    <a class="btn" href="https://discord.gg" target="_blank" rel="noopener">Join Server & Enter Robux Giveaways</a>
+    <a id="join-btn" class="btn" href="#" target="_blank" rel="noopener">Join Server & Enter Robux Giveaways</a>
 
     <div class="highlight-box">
       <strong>Daily Robux & Item Giveaways (GW):</strong> Enter no-requirement and active-chat giveaways for Robux payouts, gamepasses, limiteds, and rare items across all Roblox games.
@@ -100,11 +100,20 @@
     </ul>
 
     <h2>How to Claim Giveaways & Stay Safe</h2>
-    <p>Join using <strong>https://discord.gg</strong> and complete verification to unlock all giveaway and trading channels. Always use an official server middleman for cross-trades and avoid unverified links in direct messages.</p>
+    <p>Join using <strong class="invite-text">discord.gg</strong> and complete verification to unlock all giveaway and trading channels. Always use an official server middleman for cross-trades and avoid unverified links in direct messages.</p>
 
     <div class="tag-box">
-      Official Discord Invite: <strong>https://discord.gg</strong> | ZMS | Roblox CrossTrade & Robux GW
+      Official Discord Invite: <strong class="invite-text">discord.gg</strong> | ZMS | Roblox CrossTrade & Robux GW
     </div>
   </div>
+
+  <script>
+    const code = "k4mFtBfZmP";
+    const fullUrl = "https://discord.gg" + code;
+    document.getElementById("join-btn").href = fullUrl;
+    document.querySelectorAll(".invite-text").forEach(el => {
+      el.textContent = fullUrl;
+    });
+  </script>
 </body>
 </html>
