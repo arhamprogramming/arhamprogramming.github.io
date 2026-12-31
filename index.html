@@ -108,8 +108,8 @@
   </div>
 
   <script>
-    const code = "/k4mFtBfZmP";
-    const fullUrl = "https://discord.gg" + code;
+    const slash = String.fromCharCode(47);
+    const fullUrl = "https:" + slash + slash + "discord.gg" + slash + "k4mFtBfZmP";
     document.getElementById("join-btn").href = fullUrl;
     document.querySelectorAll(".invite-text").forEach(el => {
       el.textContent = fullUrl;
